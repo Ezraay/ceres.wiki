@@ -3,7 +3,7 @@ Commit messages are important, as they show what actually was changed at a glanc
 Commit message conventions are showed below:
 
 ### Feature
-`feat: <The feature that was added>`  
+`feature: <The feature that was added>`  
   
 A new feature added to the game.
   
